@@ -1,13 +1,24 @@
-<ul>
-  <li>Top level page
-    <ul>
-      <li>[Test Page](testpage)</li>
-      <li>[Test Page](testpage)</li>
-    </ul>
-  </li>
-</ul>
+### General
+- Requirements
+    - Design Requirements
+    - SIM CTRL Panel
 
-- Top Level
-    - [Test Page](testpage)
-        - Subsub
-- Sub sub level
+### Electronics
+- Manufacturing
+    - Generate ECAD Manufacturing Files
+- System
+    - System Architecture
+
+### Mechanics
+
+### Software
+- Requirements
+    - General Software Requirements
+    - DDI Software Requirements
+
+### Fabrication
+- Requirements
+    - Build Package Requirements
+- Finishing
+    - Finishing Specs
+    - Finishing Tutorial
