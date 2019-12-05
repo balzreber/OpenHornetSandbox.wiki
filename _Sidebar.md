@@ -7,7 +7,7 @@
 - Manufacturing
     - Generate ECAD Manufacturing Files
 - System
-    - System Architecture
+    - [System Architecture](System-Architecture)
 
 ### Mechanics
 
